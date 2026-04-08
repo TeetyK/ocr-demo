@@ -9,7 +9,7 @@ def main():
         "--model",
         type=str,
         default="easyocr",
-        choices=["easyocr", "tesseract"],
+        choices=["easyocr", "tesseract", "paddleocr", "doctr"],
         help="OCR model to use (default: easyocr)"
     )
     parser.add_argument(
